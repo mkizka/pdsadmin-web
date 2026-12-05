@@ -1,6 +1,7 @@
 allowBuilds:
   "@swc/core": false
   better-sqlite3: true
+  core-js: false
   esbuild: false
   protobufjs: false
   sharp: false
