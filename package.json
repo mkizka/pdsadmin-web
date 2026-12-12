@@ -15,7 +15,7 @@
     "typecheck": "tsc -b"
   },
   "dependencies": {
-    "@atcute/client": "5.1.2",
+    "@atcute/client": "6.0.0",
     "@conform-to/react": "1.21.4",
     "@conform-to/zod": "1.21.4",
     "@tailwindcss/vite": "4.3.5",
@@ -31,7 +31,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@atcute/atproto": "4.0.5",
+    "@atcute/atproto": "5.0.0",
     "@atproto/dev-env": "0.8.6",
     "@egoist/tailwindcss-icons": "1.9.2",
     "@iconify-json/lucide": "1.2.165",
