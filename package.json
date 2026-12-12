@@ -15,7 +15,7 @@
     "typecheck": "tsc -b"
   },
   "dependencies": {
-    "@atcute/client": "5.1.2",
+    "@atcute/client": "6.0.0",
     "@conform-to/react": "1.21.4",
     "@conform-to/zod": "1.21.4",
     "@tailwindcss/vite": "4.3.5",
